@@ -1,10 +1,16 @@
+import Data from "./Data"
+
 function Fail() {
+
+  const filteredStudents =  Data.filter((student) => student.marks < 50)
+
     return (
-        <div>
-            <h1>Fail</h1>
-            <h3>Sorry, Better Luck Next Time!!</h3>
-        </div>
+        filteredStudents.map((student => <div>
+            <h3>Name : {student.name}</h3>
+            <h3>Marks : {student.marks}</h3>
+            <hr />
+        </div>))
     )
 }
 
-export default Fail
+export default Fail;

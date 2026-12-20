@@ -1,15 +1,17 @@
+import Data from "./Data"
 
+function Pass() {
 
+  const filteredStudents =  Data.filter((student) => student.marks >= 50)
 
-// -------------------------------------------------------------
+    return (
+        filteredStudents.map((student => <div>
+            <h3>Name : {student.name}</h3>
+            <h3>Marks : {student.marks}</h3>
+            
+            <hr />
+        </div>))
+    )
+}
 
-// function Pass() {
-//     return (
-//         <div>
-//             <h1>Pass</h1>
-//             <h3>Congrat's Abdullah</h3>
-//         </div>
-//     )
-// }
-
-// export default Pass
+export default Pass;
