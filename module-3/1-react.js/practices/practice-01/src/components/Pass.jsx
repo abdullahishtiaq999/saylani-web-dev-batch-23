@@ -1,5 +1,13 @@
+// function Pass() {
+//   return (
+//     <div>
+//       <h1 style={{ color: "green" }}>Pass</h1>
+//       <p>Congratulations for Passing the exam</p>
+//     </div>
+//   );
+// }
 
-
+// export default Pass;
 
 // -------------------------------------------------------------
 

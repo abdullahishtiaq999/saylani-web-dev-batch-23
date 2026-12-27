@@ -1,4 +1,27 @@
+import Result from "./components/Result";
 
+function App() {
+  return <Result marks={80} />;
+}
+
+export default App;
+
+// ---------------------------------------------------------
+
+// import Pass from "./components/Pass";
+// import Fail from "./components/Fail";
+
+// function App() {
+//   let marks = 30;
+
+//   if (marks >= 50) {
+//     return <Pass />;
+//   } else {
+//     return <Fail />;
+//   }
+// }
+
+// export default App;
 
 // --------------------------------------------------------------
 
@@ -6,7 +29,7 @@
 // import Pass from "./components/Pass"
 
 // function App() {
-  
+
 //   let marks = 60
 
 //   if(marks >= 50) {
@@ -51,7 +74,6 @@
 
 // export default App
 
-
 // --------------------------------------------------------------
 
 // function sum(a, b) {
@@ -73,7 +95,6 @@
 
 // export default App
 
-
 // --------------------------------------------------------------
 
 // function App() {
@@ -86,7 +107,6 @@
 // }
 
 // export default App
-
 
 // -----------------------------------------------------------------
 
