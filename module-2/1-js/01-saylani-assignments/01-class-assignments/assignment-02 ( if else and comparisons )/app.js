@@ -341,3 +341,73 @@
 //     case "green" : console.log("Go"); break
 //     default : console.log("invalid color")
 // }
+
+// task 30
+
+// const amount = 5000;
+// let disc = 0;
+// let discAmount = 0;
+// if (amount >= 5000) {
+//     disc = 20;
+//     discAmount = amount * disc / 100;
+//     console.log(`You got ${disc}% discount and your final amount is ${amount - discAmount} and discount price is ${discAmount}`);
+// } else if (amount >= 3000) {
+//     disc = 15;
+//     discAmount = amount * disc / 100;
+//     console.log(`You got ${disc}% discount and your final amount is ${amount - discAmount} and discount price is ${discAmount}`);
+// } else if (amount >= 1000) {
+//     disc = 10;
+//     discAmount = amount * disc / 100;
+//     console.log(`You got ${disc}% discount and your final amount is ${amount - discAmount} and discount price is ${discAmount}`);
+// } else {
+//     console.log(`you got no discount and your final amount is ${amount}`);
+// }
+
+// task 31
+
+// let num1 = 1;
+// let num2 = 2;
+// let num3 = 3;
+
+// if (num1 === num2 && num1 === num3) {
+//     console.log(`All numbers are equal`);
+// } else if (num1 === num2 || num1 === num3 || num2 === num3) {
+//     console.log(`Two numbers are equal`);
+// } else {
+//     console.log(`All numbers are different`);
+// }
+
+// task 32
+
+// const marks = 60;
+// const attendence = 50;
+// const familyIncome = 30000;
+// if (marks >= 85 && attendence >= 90 && familyIncome < 50000) {
+//     console.log(`You got scholarship`);
+// } else {
+//     console.log(`You are not eligible for scholarship`);
+// }
+
+// task 33
+
+// let balance = 10000;
+// const widthrawAmount = 5000;
+// const pin = 1234;
+
+// if (pin === 1234) {
+//     if (widthrawAmount > 0) {
+//         if (balance >= widthrawAmount) {
+//             balance = balance - widthrawAmount
+//             console.log(`Your remaining amount is ${balance}`);
+//         } else {
+//             console.log(`Insufficient balance 🙃`);
+//         }
+//     } else {
+//         console.log(`You entered wrong widthraw amount`);
+//     }
+// } else {
+//     console.log(`you entered wrong pin`);
+// }
+
+// task 34
+
