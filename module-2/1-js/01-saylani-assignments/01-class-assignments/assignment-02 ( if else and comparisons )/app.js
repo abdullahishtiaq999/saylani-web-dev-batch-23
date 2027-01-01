@@ -411,3 +411,17 @@
 
 // task 34
 
+// const marks = 0;
+// const attendence = 0;
+// if (marks >= 40) {
+//   if (attendence >= 75) {
+//     console.log("Passed");
+//   } else {
+//     console.log("Attendence is less than 75%");
+//   }
+// } else {
+//   console.log("Failed");
+// }
+
+// task 35
+
